@@ -1,0 +1,37 @@
+*{
+    margin: 5px;
+    padding: 10px;
+    box-sizing: content-box;
+}
+body{
+    background: aqua;
+    font-family: Arial, Helvetica, sans-serif;
+}
+img{
+    width: 400px;
+    height: 200px;
+    display: block;
+    margin: 20px auto;
+    border: solid black;
+    border-radius: 5px;
+}
+h1{
+    color: red;
+    font-size: 40px;
+    font-weight: bold;
+    text-transform: capitalize;
+    text-shadow: 3px 3px 2px maroon;
+    text-decoration:overline;
+    text-decoration-color:yellowgreen;
+    text-align: center;
+}
+b{
+    color: red;
+    text-decoration: underline;
+    text-shadow:2px 2px 1px yellowgreen ;
+}
+p{
+    color: crimson;
+    font-size: 20px;
+    text-decoration: underline;
+}
